@@ -1,5 +1,17 @@
-question = [
-    {"quest": "Сколько дней в неделе", "right": "7"}, 
-    {"quest": "Сколько лап у кошки", "right": "4"}
-]
-print(question[1]["right"])
+from tkinter import *
+
+root = Tk
+root.geometry("500x500")
+root.resizable(False, False)
+root.title("Приложение для теста")
+
+text1 = Label(text="Введите ваш текст", font=("Arial", 16))
+text2.place(anchor="center", relx=0.5, rely=0.1)
+
+entry = Entry(width=30, font=("Arial", 14))
+entry.place(anchor="center", relx=0.5, rely=0.3)
+
+but = Button(text="Ввести текст", font=("Arial", 16), width= 10, height= 1)
+but.place(anchor="center", relx=0.5, rely=0.4)
+
+root.mainloop()
