@@ -1,12 +1,12 @@
 from tkinter import *
-
-root = Tk
+import funcs
+root = Tk()
 root.geometry("500x500")
 root.resizable(False, False)
 root.title("Приложение для теста")
 
 text1 = Label(text="Введите ваш текст", font=("Arial", 16))
-text2.place(anchor="center", relx=0.5, rely=0.1)
+text1.place(anchor="center", relx=0.5, rely=0.1)
 
 entry = Entry(width=30, font=("Arial", 14))
 entry.place(anchor="center", relx=0.5, rely=0.3)
